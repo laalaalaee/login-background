@@ -11,6 +11,7 @@ use Filament\Notifications\Notification;
 use Filament\Panel;
 use Filament\Schemas\Components\Section;
 use Filament\View\PanelsRenderHook;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\HtmlString;
 use Throwable;
@@ -125,7 +126,7 @@ class LoginBackgroundPlugin implements HasPluginSettings, Plugin
             Storage::disk('public')->delete($old['background']);
         }
 
-        file_put_contents($this->settingsFile(), json_encode($new, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
+        File::put($this->settingsFile(), json_encode($new, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
 
         Notification::make()
             ->title('Login background saved')

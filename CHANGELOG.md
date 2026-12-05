@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-05)
+
+- Settings are saved with Laravel's file helper instead of a direct PHP file call, as required by the plugin review on pelican.dev. Nothing changes for users: your image and settings stay where they are.
+
 ## 1.0.0 (2026-12-05)
 
 First release.
