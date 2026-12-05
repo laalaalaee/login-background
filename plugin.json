@@ -1,0 +1,16 @@
+{
+    "id": "login-background",
+    "name": "Login Background",
+    "author": "laalaalaee",
+    "version": "1.0.0",
+    "description": "Your own background image on the login page.",
+    "category": "plugin",
+    "api_version": 1,
+    "url": "https://github.com/laalaalaee/login-background",
+    "update_url": "https://pelican.dev/plugins/login-background/update.json",
+    "namespace": "Laalaalaee\\LoginBackground",
+    "class": "LoginBackgroundPlugin",
+    "panels": null,
+    "panel_version": null,
+    "composer_packages": null
+}

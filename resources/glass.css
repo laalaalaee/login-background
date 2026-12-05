@@ -1,0 +1,20 @@
+/* Login Background: glass card so the form stays readable on the image (light and dark theme). */
+
+.fi-simple-layout .fi-simple-main {
+    background: rgba(255, 255, 255, .72) !important;
+    -webkit-backdrop-filter: blur(var(--lb-blur)) saturate(140%);
+    backdrop-filter: blur(var(--lb-blur)) saturate(140%);
+    border: 1px solid rgba(0, 0, 0, .06);
+    border-radius: 20px !important;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, .25) !important;
+}
+
+.dark .fi-simple-layout .fi-simple-main {
+    background: rgba(14, 14, 20, .55) !important;
+    border-color: rgba(255, 255, 255, .08);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 255, 255, .06) !important;
+}
+
+.dark .fi-simple-layout .fi-input-wrp {
+    background: rgba(255, 255, 255, .04) !important;
+}
